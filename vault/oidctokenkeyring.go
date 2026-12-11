@@ -37,7 +37,7 @@ func (o OIDCTokenKeyring) Has(startURL string) (bool, error) {
 	}
 
 	for _, k := range kk {
-		if startURL == k {
+		if o.fmtKey(startURL) == k {
 			return true, nil
 		}
 	}
